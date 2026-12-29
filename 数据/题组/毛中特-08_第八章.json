@@ -1,0 +1,120 @@
+{
+  "session_id": "毛中特-08_第八章",
+  "rel_page": "题组/02_毛中特/08_第八章_科学发展观.md",
+  "is_retest": false,
+  "created_at": "2026-10-30T20:36:47+08:00",
+  "pack": {
+    "part": 2,
+    "subject": "毛中特",
+    "subject_full": "毛泽东思想和中国特色社会主义理论体系概论",
+    "title": "毛中特 · 第八章 科学发展观",
+    "short_title": "第八章 科学发展观",
+    "edition": "2027肖秀荣考研政治1000题",
+    "questions": [
+      {
+        "id": "毛中特-单055",
+        "part": 2,
+        "subject": "毛中特",
+        "subject_full": "毛泽东思想和中国特色社会主义理论体系概论",
+        "subject_dir": "02_毛中特",
+        "chapter_index": "08",
+        "chapter_key": "第八章",
+        "chapter": "第八章 科学发展观",
+        "type": "A",
+        "sec": "single",
+        "num": 55,
+        "stem": "科学发展观的基本要求是",
+        "options": [
+          "A. 推动经济社会发展",
+          "B. 以人为本",
+          "C. 全面协调可持续",
+          "D. 统筹兼顾"
+        ],
+        "answer": "C",
+        "locator": "精讲 P130考点29-1",
+        "explanation": "推动经济社会发展是科学发展观的第一要义，以人为本是科学发展观的核心立场，全面协调可持续是科学发展观的基本要求，统筹兼顾是科学发展观的根本方法。C正确。",
+        "tip": "",
+        "q_pdf_page": 80,
+        "supplemented": false
+      },
+      {
+        "id": "毛中特-单056",
+        "part": 2,
+        "subject": "毛中特",
+        "subject_full": "毛泽东思想和中国特色社会主义理论体系概论",
+        "subject_dir": "02_毛中特",
+        "chapter_index": "08",
+        "chapter_key": "第八章",
+        "chapter": "第八章 科学发展观",
+        "type": "A",
+        "sec": "single",
+        "num": 56,
+        "stem": "坚持中国特色社会主义政治发展道路，最根本的是要",
+        "options": [
+          "A. 坚持党的领导、人民当家作主、依法治国有机统一",
+          "B. 坚持政治安全、人民安全、国家利益至上有机统一",
+          "C. 坚持历史和现实、理论和实践、形式和内容有机统一",
+          "D. 坚持人民民主和国家意志有机统一"
+        ],
+        "answer": "A",
+        "locator": "精讲 P130考点29 -2-②",
+        "explanation": "坚持中国特色社会主义政治发展道路，最根本的是要坚持党的领导、人民当家作主、依法治国有机统一。其中，党的领导是人民当家作主和依法治国的根本保证，人民当家作主是社会主义民主政治的本质和核心，依法治国是党领导人民治理国家的基本方略。A正确，B、C、D错误。",
+        "tip": "",
+        "q_pdf_page": 80,
+        "supplemented": false
+      },
+      {
+        "id": "毛中特-多058",
+        "part": 2,
+        "subject": "毛中特",
+        "subject_full": "毛泽东思想和中国特色社会主义理论体系概论",
+        "subject_dir": "02_毛中特",
+        "chapter_index": "08",
+        "chapter_key": "第八章",
+        "chapter": "第八章 科学发展观",
+        "type": "X",
+        "sec": "multi",
+        "num": 58,
+        "stem": "科学发展观创造性回答了新形势下实现什么样的发展、怎样发展等重大问题。科学发展观的集中概括是",
+        "options": [
+          "A. 第一要义是发展",
+          "B. 核心立场是以人力本",
+          "C. 基本要求是全面协调可持续",
+          "D. 根本方法是统筹兼顾"
+        ],
+        "answer": "ABCD",
+        "locator": "精讲 P130考点29-1",
+        "explanation": "出处精讲 P130考点29-1",
+        "tip": "",
+        "q_pdf_page": 89,
+        "supplemented": false
+      },
+      {
+        "id": "毛中特-多059",
+        "part": 2,
+        "subject": "毛中特",
+        "subject_full": "毛泽东思想和中国特色社会主义理论体系概论",
+        "subject_dir": "02_毛中特",
+        "chapter_index": "08",
+        "chapter_key": "第八章",
+        "chapter": "第八章 科学发展观",
+        "type": "X",
+        "sec": "multi",
+        "num": 59,
+        "stem": "科学发展观最鲜明的精神实质是",
+        "options": [
+          "A. 解放思想",
+          "B. 实事求是",
+          "C. 与时俱进",
+          "D. 求真务实"
+        ],
+        "answer": "ABCD",
+        "locator": "精讲 P130考点30-1",
+        "explanation": "出处精讲 P130考点30-1",
+        "tip": "",
+        "q_pdf_page": 89,
+        "supplemented": false
+      }
+    ]
+  }
+}
