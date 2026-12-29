@@ -14,6 +14,18 @@ sync_from_obsidian.sh
 *.PDF
 *.apkg
 
+# Personal practice logs, mistake cards & workbench docs (kept locally in iCloud only)
+00_开始刷题.md
+01_待复测与错题库.md
+02_刷题与批改规则.md
+03_个人陷阱清单.md
+考点与错题卡/
+复盘/
+讲解/
+题组/复测/
+数据/题组/*-due-*.json
+数据/practice.sqlite3
+
 # SQLite temporary journal files
 *.sqlite3-wal
 *.sqlite3-shm
